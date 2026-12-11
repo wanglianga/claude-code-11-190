@@ -1,0 +1,150 @@
+{
+  "results": [
+    {
+      "name": "首帧 < 1.5s（5 Mbps / 100 ms，从导航开始）",
+      "ok": true,
+      "detail": "704 ms"
+    },
+    {
+      "name": "另一台泵未被请求",
+      "ok": true,
+      "detail": "B 资源完全未请求"
+    },
+    {
+      "name": "第一圈已完成",
+      "ok": true,
+      "detail": "turnProgress=1"
+    },
+    {
+      "name": "首圈展品资源响应体 ≤ 256 KiB",
+      "ok": true,
+      "detail": "63.7 KiB（0.0 + 46.9 + 16.8）"
+    },
+    {
+      "name": "首圈另一台泵零请求（第二类预算）",
+      "ok": true,
+      "detail": "B 型始终未触发"
+    },
+    {
+      "name": "首圈时长已记录",
+      "ok": true,
+      "detail": "15.02 s after boot"
+    },
+    {
+      "name": "首圈已收叶轮资料（A）",
+      "ok": true,
+      "detail": "16.75 KiB A-impeller.bin"
+    },
+    {
+      "name": "开罩后朝向保持",
+      "ok": true,
+      "detail": "angle 5.525 vs 5.525"
+    },
+    {
+      "name": "开罩后部件属于当前步骤",
+      "ok": true,
+      "detail": "移开的护罩 / 横向握把 / 叶轮 / 轴"
+    },
+    {
+      "name": "点击零件名称属于当前步骤",
+      "ok": true,
+      "detail": "已选零件 · 轮毂"
+    },
+    {
+      "name": "叶轮页显示 6 片（A）",
+      "ok": true,
+      "detail": "A · 6 片"
+    },
+    {
+      "name": "首次看到正确叶片记录了等待",
+      "ok": true,
+      "detail": "stage recorded"
+    },
+    {
+      "name": "叶片等待可度量",
+      "ok": true,
+      "detail": "0 ms, +0.0 KiB"
+    },
+    {
+      "name": "关罩后仍可旋转",
+      "ok": true,
+      "detail": "delta -2.634 rad"
+    },
+    {
+      "name": "回看内部无新增资源",
+      "ok": true,
+      "detail": "Δ 0 B"
+    },
+    {
+      "name": "回看内部身份正确",
+      "ok": true,
+      "detail": "A step 2"
+    },
+    {
+      "name": "第二轮回看仍无新增资源",
+      "ok": true,
+      "detail": "Δ 0 B"
+    },
+    {
+      "name": "第二轮回看身份正确",
+      "ok": true,
+      "detail": "A step 2"
+    },
+    {
+      "name": "连续操作后画面身份一致",
+      "ok": true,
+      "detail": "A/1 vs A/1 req=undefined"
+    },
+    {
+      "name": "B 叶轮片数身份正确（7）",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "切换 B 后 A 的迟到资料未替换画面",
+      "ok": true,
+      "detail": "displayed A"
+    },
+    {
+      "name": "切泵后画面为 B 叶轮",
+      "ok": true,
+      "detail": "B · 7"
+    },
+    {
+      "name": "切换时才下载 B（有计量）",
+      "ok": true,
+      "detail": "63.6 KiB B 资源"
+    },
+    {
+      "name": "A 迟到请求未覆盖（无残留 loading）",
+      "ok": true,
+      "detail": "all settled"
+    },
+    {
+      "name": "快速来回换泵后画面与标签一致",
+      "ok": true,
+      "detail": "A/0 vs A/0"
+    },
+    {
+      "name": "快速来回换泵后无挂起请求",
+      "ok": true
+    },
+    {
+      "name": "B 旋转 180° 后身份保持",
+      "ok": true,
+      "detail": "B"
+    },
+    {
+      "name": "上下文丢失期间停止绘制",
+      "ok": true,
+      "detail": "245 → 245"
+    },
+    {
+      "name": "上下文恢复后继续绘制并保持身份",
+      "ok": true,
+      "detail": "245 → 283, B"
+    }
+  ],
+  "failures": 0,
+  "generatedAt": "2026-12-11T00:13:16.282Z"
+}

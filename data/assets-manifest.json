@@ -1,0 +1,70 @@
+{
+  "version": 3,
+  "budget": {
+    "firstViewBytes": 65536,
+    "detailBytes": 49152,
+    "firstLapBudgetBytes": 262144
+  },
+  "exhibits": [
+    {
+      "id": "A",
+      "home": {
+        "file": "A-home.bin",
+        "bytes": 48064,
+        "gzipBytes": 27589,
+        "sha256": "9e910838302eb57836fe1d67cd8a5555c03a376eba4d906d154c5771e9b3c993",
+        "vertices": 2506,
+        "triangles": 2928
+      },
+      "detail": {
+        "file": "A-impeller.bin",
+        "bytes": 17152,
+        "gzipBytes": 8504,
+        "sha256": "f80130639ee72ecb7bdd05082c0d0a3f2f9908a26845a67585cefd6cb1097bdc",
+        "vertices": 1002,
+        "triangles": 816
+      }
+    },
+    {
+      "id": "B",
+      "home": {
+        "file": "B-home.bin",
+        "bytes": 43756,
+        "gzipBytes": 25244,
+        "sha256": "53d0f91dfd7d2aa8e7852ed73ca465dddfd0280c7833d14420409d4b13a76ee8",
+        "vertices": 2303,
+        "triangles": 2616
+      },
+      "detail": {
+        "file": "B-impeller.bin",
+        "bytes": 21400,
+        "gzipBytes": 10193,
+        "sha256": "0ff8efcbc217885833b6b9ec077df72ea0fb024a838c1fbaf2c17023f0a89b7a",
+        "vertices": 1284,
+        "triangles": 960
+      }
+    }
+  ],
+  "files": {
+    "A-home.bin": {
+      "bytes": 48064,
+      "gzipBytes": 27589,
+      "sha256": "9e910838302eb57836fe1d67cd8a5555c03a376eba4d906d154c5771e9b3c993"
+    },
+    "A-impeller.bin": {
+      "bytes": 17152,
+      "gzipBytes": 8504,
+      "sha256": "f80130639ee72ecb7bdd05082c0d0a3f2f9908a26845a67585cefd6cb1097bdc"
+    },
+    "B-home.bin": {
+      "bytes": 43756,
+      "gzipBytes": 25244,
+      "sha256": "53d0f91dfd7d2aa8e7852ed73ca465dddfd0280c7833d14420409d4b13a76ee8"
+    },
+    "B-impeller.bin": {
+      "bytes": 21400,
+      "gzipBytes": 10193,
+      "sha256": "0ff8efcbc217885833b6b9ec077df72ea0fb024a838c1fbaf2c17023f0a89b7a"
+    }
+  }
+}
